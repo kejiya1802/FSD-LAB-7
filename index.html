@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>fsd-lab-7</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+  <a-assets>
+    <img id="classroom" src={classroom} />
+  </a-assets>
+  <a-sky src="#classroom" rotation="0 -90 0"></a-sky>
+  <a-entity camera position="0 1.6 0" look-controls></a-entity>
+  <a-scene vr-mode-ui="enabled: true"></a-scene>
+</html>
